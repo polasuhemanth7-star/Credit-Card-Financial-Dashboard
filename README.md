@@ -217,8 +217,7 @@ Contains transaction-related information including:
 \## 📷 Dashboard Preview
 
 
-
-!\[Dashboard](dashboard\_screenshot.png)
+Dashboard_Screenshot.png
 
 
 
